@@ -8,7 +8,7 @@ terraform {
 }
 
 provider "aws" {
-  region = "ap-south-2"   # Hyderabad region
+  region = "ap-south-2"
 }
 
 # Get latest Amazon Linux 2023 AMI
@@ -28,7 +28,7 @@ resource "aws_instance" "web_dev" {
   }
 }
 
-# Output the public IP
+# Outputs
 output "instance_public_ip" {
   value = aws_instance.web_dev.public_ip
 }
@@ -36,4 +36,4 @@ output "instance_public_ip" {
 output "instance_id" {
   value = aws_instance.web_dev.id
 }
-EOF
+ 
